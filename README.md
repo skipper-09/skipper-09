@@ -61,7 +61,6 @@ I enjoy combining software engineering with networking technologies to create pr
 ## 📫 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-skipper--09-181717?style=for-the-badge&logo=github)](https://github.com/skipper-09)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL_KAMU)
 
 ---
 
