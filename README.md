@@ -57,19 +57,15 @@ I enjoy combining software engineering with networking technologies to create pr
 
 ---
 
-### 📫 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/skipper-09](https://github.com/skipper-09)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:YOUR_EMAIL\@example.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+## 📫 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-skipper--09-181717?style=for-the-badge&logo=github)](https://github.com/skipper-09)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL_KAMU)
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Building technology, automating networks, and turning ideas into reality."\</i>
-\</p>
+<p align="center">
+  <i>Building technology, automating networks, and turning ideas into reality.</i>
+</p>
+
